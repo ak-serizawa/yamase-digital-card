@@ -1,6 +1,7 @@
 // 名刺の中身。lit.link のように、プロフィールの下にリンクを並べる。
+// 公式のアドレス：https://card.yamaselab.com/ （開くと yamase/ に進む）
 // キー（"yamase"）がURLの最後の部分になる：
-//   https://ak-serizawa34.github.io/yamase-digital-card/yamase/
+//   https://card.yamaselab.com/yamase/
 // ※NFCタグに書いたあとはキーを変えないこと（URLが変わってタグが使えなくなる）。
 // 中身（名前・リンク・並び順など）はいつ変えても大丈夫。
 //
