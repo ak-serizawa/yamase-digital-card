@@ -5,13 +5,24 @@ hotorino は YAMASE の中の事業なので、別の名刺にせず、YAMASE �
 share-me（https://share-me.design/serizawaakihiro）の代わりに、自分で持つ。
 GitHub Pages で公開する（2026-11-19 決定）。
 
-## URL（NFCタグに書き込むもの）
+## URL（紙の名刺のQRとNFCタグに入れるもの）
 
-`https://ak-serizawa34.github.io/yamase-digital-card/yamase/`
+`https://card.yamaselab.com/`
 
-このアドレスで確定（2026-11-19。独自ドメインにはしない）。
+これが公式のアドレス（2026-12-31 決定。2026-11-19 の「独自ドメインにはしない」を変えた）。トップを開くと、自動で `yamase/` に進む。
 
-- タグに書いたURLは、あとから変えられない。フォルダ名（`yamase/` など）も、公開先のアドレスも変えないこと
+DNS と GitHub Pages の設定が済むまでは、まだ開けない。それまでは `https://ak-serizawa.github.io/yamase-digital-card/` で見られる。
+
+### 前のアドレスが開けなくなったわけ
+
+前のアドレス `https://ak-serizawa34.github.io/yamase-digital-card/yamase/` は、404 になる。GitHub のユーザー名を `ak-serizawa34` から `ak-serizawa` に変えたため。GitHub Pages のアドレスにはユーザー名が入り、前の名前からは自動で進まない。
+自分のドメインなら、GitHub の名前や公開先が変わっても、同じアドレスを使い続けられる。
+
+**NFCタグに前のアドレスを書いていたら、`https://card.yamaselab.com/` に書き直す**（新しいアドレスが開けるのを確かめてから）。
+
+### 守ること
+
+- 配ったタグや刷った名刺のURLは、あとから直せない。フォルダ名（`yamase/` など）も、公開先のアドレスも変えないこと
 - ページの中身は、`cards.js` を直せばいつでも変わる（タグはそのまま）
 
 ## できること
@@ -34,6 +45,7 @@ GitHub Pages で公開する（2026-11-19 決定）。
 
 ## ファイル
 
+- `index.html` … トップ。開くと `yamase/` に進む
 - `cards.js` … 名刺の中身
 - `assets/card.css` / `assets/card.js` … 見た目と動き（全部の名刺で共通）
 - `<キー>/index.html` … それぞれの名刺のURLになるページ
